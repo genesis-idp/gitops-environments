@@ -1,0 +1,3 @@
+# Managed by the IDP rehearsal script.
+* @genesis-idp/idp-platform
+/apps/order-processor/prod/values.yaml @genesis-idp/idp-checkout-squad
